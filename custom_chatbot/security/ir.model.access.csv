@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_custom_chatbot_conversation,custom_chatbot.conversation,model_custom_chatbot_conversation,,1,1,1,1
+access_custom_chatbot_message,custom_chatbot.message,model_custom_chatbot_message,,1,1,1,1
+access_custom_chatbot_config,custom_chatbot.config,model_custom_chatbot_config,,1,1,1,1
+access_custom_chatbot_bot,custom_chatbot.bot,model_custom_chatbot_bot,,1,1,1,1

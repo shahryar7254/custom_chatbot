@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+<!--    &lt;!&ndash; Simple QWeb Template for Chatbot Widget &ndash;&gt;-->
+<!--    <template id="chatbot_widget_template" name="Chatbot Widget">-->
+<!--        <div t-name="custom_chatbot.chatbot_widget" class="o_chatbot_widget">-->
+<!--            <div class="chatbot-header">-->
+<!--                <h4>AI Assistant</h4>-->
+<!--                <button class="btn btn-minimize o_chatbot_minimize">−</button>-->
+<!--                <button class="btn btn-close o_chatbot_close">×</button>-->
+<!--            </div>-->
+<!--            <div class="chatbot-messages">-->
+<!--                <div class="welcome-message">-->
+<!--                    <p>Hello! I'm your AI assistant. How can I help you today?</p>-->
+<!--                </div>-->
+<!--            </div>-->
+<!--            <div class="chatbot-input">-->
+<!--                <textarea class="o_chatbot_input" placeholder="Type your message here..."></textarea>-->
+<!--                <button class="btn btn-primary o_chatbot_send">Send</button>-->
+<!--            </div>-->
+<!--        </div>-->
+<!--    </template>-->
+</odoo>
